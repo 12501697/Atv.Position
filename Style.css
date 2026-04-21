@@ -1,0 +1,142 @@
+
+ul{list-style: none;
+
+}
+
+li{padding-left: 5%;
+display: inline-block;
+vertical-align: middle;
+position: relative;
+left: 395px;}
+
+.logis{
+width: 66.81px;
+height: 79.38;
+right: 4px  ;
+} 
+
+menu{position: fixed;
+left: 560px;
+width: 100%;}
+
+#sesso{background-image: url(header-bg.png);
+background-repeat: no-repeat;
+height: 750px;
+position: relative;
+background-position: center;
+width: 100%;
+text-align: center;
+}
+
+.texti{position:absolute;
+color: white;
+left: 50%;
+top: 50%;
+transform: translate(-50%,-50%);
+font-size: 40px;
+font-family: "Playfair Display", serif;
+}
+
+.fine{
+font-family: "Roboto", sans-serif;
+font-size: 20px;
+}
+
+hr{
+    border: 0;
+    border-bottom: solid 1px white;
+    margin: 16px 0;
+}
+
+.texti1{position: relative;
+color: white;
+left: 680px;
+top: 370px;
+}
+
+.fofis{position: fixed;
+right: 0;
+top:365px;
+}
+
+.fofis2{position: fixed;
+left: 0;
+top: 365px;
+}
+.nav-btn{
+font-family: "Roboto", sans-serif;
+font-size: 13px;
+}
+
+.Daily{
+position: relative;
+left: 390px;
+font-family: "Playfair Display", serif;
+font-size: 25px;
+font-weight: 2px;
+letter-spacing: 10px;
+margin-bottom: 1px;
+top: 300px;
+}
+.aura{display: inline-block;
+position: relative;
+top: -250px;
+left: 75px;
+font-family: "Playfair Display", serif;
+font-size: 15px;
+width: 49%;
+}
+.marrom{position: relative;
+display: inline-block;
+width: 49%;
+background-color: #FAF5F0;
+height: 1175px;
+margin: 0;
+top: -332px;
+}
+.geral{margin: auto;
+width: 65%;
+}
+.botaomenu{position: relative;
+top: -700px;
+right: 90px;
+background-color: #AD9966;
+width: 197.63px;
+height: 50px;
+left:400px;
+}
+.allmenu{position: relative;
+right: 350px;
+top: 5px;
+font-size: 25px;
+}
+
+.tit1{text-align: center;
+position: relative;
+top: 45px;
+}
+
+.tit2{text-align: center;
+position: relative;
+top: 75px;
+}
+
+.tit3{text-align: center;
+position: relative;
+top: 75px;
+}
+
+.info1{text-align: center;
+position: relative;
+top: 90px;
+}
+
+.info2{text-align: center;
+position: relative;
+top: 90px;
+}
+
+.info3{text-align: center;
+position: relative;
+top: 90px;
+}
